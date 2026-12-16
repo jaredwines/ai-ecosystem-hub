@@ -39,6 +39,19 @@ Ask questions such as:
 
 Answer ordinary questions directly. Consult the applicable owning sources, use planning and impact methods when relevant, and distinguish documented capabilities from verified access. No automatic writes, diagnostics, installation or downstream changes are authorized. Use only authorized sources; keep private context out of public documentation.
 
+### On-demand project onboarding
+
+| Request | Behavior |
+| --- | --- |
+| Onboard / Onboard all | Discover all applicable registered public projects through current APR and follow their owning repositories' onboarding procedures. |
+| Onboard Optimon (or another named project) | Retrieve the named project's authoritative onboarding prompt or native procedure and perform applicable read-only checks. |
+| Onboard on a named environment / Onboard a named project on an environment | Evaluate applicable project and environment requirements; report unavailable native checks and provide precise handoffs. |
+| Verify onboarding | Recheck an established onboarding scope; clarify if it is unavailable or ambiguous. |
+
+The Hub dynamically discovers registered projects, retrieves each applicable owning README and governing sources, and consolidates actual source retrieval, verified readiness, limitations and next steps. It does not maintain copied onboarding prompts or duplicate the project directory. Projects without a dedicated prompt use their authoritative native procedures or an explicitly identified read-only handoff.
+
+Onboarding runs only when requested. It is read-only by default: it does not install, update, repair, modify settings or repositories, run infrastructure diagnostics, or initiate an unsolicited plan or audit. Native installation, live access and activation are not inferred from source retrieval. See the [project system](project-system.md#on-demand-project-onboarding) for the governing behavior and boundaries.
+
 ## Validation Status
 
 Project sources and PSF candidate integration are prepared for native activation and independent behavioral verification. Repository publication, restoration evidence, actual native settings, fresh-session behavior and Voice Mode are separate milestones. No live infrastructure access, native activation, stable-release certification or Voice Mode behavior is claimed by this README. Verify affected behavior and report outstanding checks rather than assuming success.
