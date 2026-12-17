@@ -62,7 +62,7 @@ On this benchmark, **GPT-6 Luna** had the lowest API cost per pass. **GPT-6.2 So
 
 ## Codex model recommendation
 
-Use **GPT-6 Luna** by default. Apply the **10× ceiling** to the relevant billing table. Terminal-Bench API cost per pass helps choose a model when an exception is already justified.
+Use **GPT-6 Luna** by default. Avoid models below Luna’s **25.2% FrontierCode-AA 2.0 score** at max reasoning effort. Apply the **10× ceiling** to the relevant billing table. Terminal-Bench API cost per pass helps choose a model when an exception is already justified.
 
 - **Included allowance.** Use **Luna (1×)** for routine work and initial debugging. **GPT-6.1 Terra (10–10.53× estimated)** is a borderline exception when Luna stalls on important work and a modest step up is enough.
 - **Paid credits.** Use **Luna (1×)** for routine work and **Terra (10× at the chart’s token mix)** for harder debugging or multi-file changes where Luna struggles.
