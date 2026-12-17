@@ -10,6 +10,7 @@ A centralized, general-purpose ChatGPT Project for understanding, navigating, in
 | [project-source-workflow.md](project-source-workflow.md) | Installed PSF source operations, revision tracking and recovery |
 | [project-custom-instructions.txt](project-custom-instructions.txt) | Version-controlled native Project Instructions bootstrap |
 | README.md | Navigation, installation, usage and validation status |
+| [AGENTS.md](AGENTS.md) | Thin entry point for native AI clients using the shared project system |
 
 ## Architecture
 
@@ -25,6 +26,10 @@ Use the [Project Source Framework](https://github.com/jaredwines/project-source-
 4. In a fresh project conversation, verify source retrieval, routing, authorization, privacy and failure handling using read-only or synthetic requests. Verify actual saved configuration separately.
 
 Where authorized non-browser settings access is unavailable, perform these native steps manually. Repository publication is not activation. Follow the installed workflow for separately authorized updates, recovery or removal; never force-reset history or discard native sources.
+
+### Native AI clients
+
+Open the existing verified checkout in the intended client and follow [AGENTS.md](AGENTS.md) and the project system's native source operations contract. Shared domain instructions remain authoritative; the ChatGPT bootstrap and installed PSF workflow remain independent and unchanged. Verify instruction discovery, current source access, permissions and required connectors in that actual client. No global installation, new skill, synchronization service or additional write permission is implied. Source-level support does not establish fresh-session or cross-provider behavioral readiness.
 
 ## Usage
 
@@ -58,8 +63,8 @@ Project sources and PSF candidate integration are prepared for native activation
 
 <!--
 AI ONBOARDING
-Identify this exact repository, branch, workflow and system; retrieve complete governing instructions through authorized GitHub access. Consult the installed workflow for installation, recovery and verification; use project-owned governing sources for each applicable request. Report actual source revisions, status and limitations. This README is navigation, not authority or authorization.
+Identify this exact repository, branch, applicable revision and system. For native clients follow AGENTS.md and the system's native source operations contract; for ChatGPT retrieve governing instructions through authorized GitHub access and its installed workflow. Consult the installed workflow for installation, recovery and verification; use project-owned governing sources for each applicable request. Report actual source revisions, status and limitations. This README is navigation, not authority or authorization.
 
 AI MAINTENANCE
-Follow the installed workflow and project system. Retrieve applicable current eligibility policy and pinned template content before template work. Preserve unique content, privacy, recovery evidence and unrelated instructions. Use applicable Optimon planning and CRIF impact review, guarded publication and verified read-back. Separate native settings and behavior from repository persistence. Report limitations; do not initiate unrelated workflows or automatically update downstream projects.
+Follow the project system; use the installed workflow for ChatGPT source operations and the native source operations contract for native clients. Retrieve applicable current eligibility policy and pinned template content before template work. Preserve unique content, privacy, recovery evidence and unrelated instructions. Use applicable Optimon planning and CRIF impact review, guarded publication and verified read-back. Separate native settings and behavior from repository persistence. Report limitations; do not initiate unrelated workflows or automatically update downstream projects.
 -->
