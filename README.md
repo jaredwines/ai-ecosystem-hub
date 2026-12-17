@@ -1,35 +1,28 @@
 # AI Ecosystem Hub
 
-A centralized, general-purpose ChatGPT Project for understanding, navigating, integrating, maintaining and improving the AI ecosystem. Discuss projects, infrastructure capabilities, compatibility and improvement opportunities without replacing independent projects or granting operational authority.
+A general-purpose assistant project for understanding, navigating, integrating, maintaining and improving the AI ecosystem in capable native AI clients. Discuss projects, infrastructure capabilities, compatibility and improvement opportunities without replacing independent projects or granting operational authority.
 
 ## Repository Structure
 
 | Source | Responsibility |
 | --- | --- |
 | [project-system.md](project-system.md) | Governing project behavior, task routing and authorization |
-| [project-source-workflow.md](project-source-workflow.md) | Installed PSF source operations, revision tracking and recovery |
-| [project-custom-instructions.txt](project-custom-instructions.txt) | Version-controlled native Project Instructions bootstrap |
 | README.md | Navigation, installation, usage and validation status |
 | [AGENTS.md](AGENTS.md) | Thin entry point for native AI clients using the shared project system |
 
 ## Architecture
 
-The private native ChatGPT Project uses this public repository through authorized GitHub access. The local workflow governs source operations; the project system governs assistant behavior. The [AI Project Registry](https://github.com/jaredwines/ai-project-registry) provides on-demand public discovery. Project-owned sources remain independent and are retrieved when relevant. The Hub does not duplicate the registry, install native Codex integrations, synchronize projects or grant access.
+Native AI clients use an existing verified local checkout as their primary working source, with GitHub for required freshness checks, synchronization, history and recovery. The [project system](project-system.md) governs assistant behavior and source operations. The [AI Project Registry](https://github.com/jaredwines/ai-project-registry) provides on-demand public discovery. Project-owned sources remain independent and are retrieved when relevant. The Hub does not duplicate the registry, install native Codex integrations, synchronize projects or grant access.
 
 ## Installation
 
-Use the [Project Source Framework](https://github.com/jaredwines/project-source-framework) installation and recovery guidance for this ChatGPT Project. Revalidate target identity, current eligibility, compatible revision, permissions and recovery requirements before governed installation or maintenance. The adopted PSF revision is recorded in the installed workflow; its 1.0.0 release is a candidate, not a certified stable release. For applicable README maintenance, use the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) under the installed workflow and current template eligibility policy.
+Use an existing verified checkout in the intended authorized client. Read [AGENTS.md](AGENTS.md) and [project-system.md](project-system.md), then verify identity, revision, actual instruction discovery and the capabilities required for the requested task. Keep private context in its authorized private environment. No PSF installation, dedicated ChatGPT Project or global settings change is required. Preserve any existing external instructions, sources, memory, sharing and permissions; repository publication does not configure or remove them.
 
-1. Create or identify a dedicated private ChatGPT Project named AI Ecosystem Hub. Select project-only memory if available and appropriate; do not modify global settings.
-2. Confirm existing instructions, settings and source inventory, and complete required restoration evidence before activation. Preserve originals without disclosing private material to this public repository.
-3. Enable the authorized GitHub connection and apply the complete [Project Custom Instructions](project-custom-instructions.txt) in the native Project Instructions field. Do not change unrelated projects.
-4. In a fresh project conversation, verify source retrieval, routing, authorization, privacy and failure handling using read-only or synthetic requests. Verify actual saved configuration separately.
-
-Where authorized non-browser settings access is unavailable, perform these native steps manually. Repository publication is not activation. Follow the installed workflow for separately authorized updates, recovery or removal; never force-reset history or discard native sources.
+For applicable README maintenance, use the independent [Universal README Template](https://github.com/jaredwines/universal-readme-template) at the project system's applicable content revision, with current eligibility verified separately. Follow each other project's own integration and recovery procedures rather than applying Hub configuration to it.
 
 ### Native AI clients
 
-Open the existing verified checkout in the intended client and follow [AGENTS.md](AGENTS.md) and the project system's native source operations contract. Shared domain instructions remain authoritative; the ChatGPT bootstrap and installed PSF workflow remain independent and unchanged. Verify instruction discovery, current source access, permissions and required connectors in that actual client. No global installation, new skill, synchronization service or additional write permission is implied. Source-level support does not establish fresh-session or cross-provider behavioral readiness.
+Open the existing verified checkout in the intended client and follow [AGENTS.md](AGENTS.md) and the project system's native source operations contract. Shared domain instructions remain authoritative and independent of any source framework. Verify instruction discovery, current source access, permissions and required connectors in that actual client. No global installation, new skill, synchronization service or additional write permission is implied. Source-level support does not establish fresh-session or cross-provider behavioral readiness.
 
 ## Usage
 
@@ -57,14 +50,18 @@ The Hub dynamically discovers registered projects, retrieves each applicable own
 
 Onboarding runs only when requested. It is read-only by default: it does not install, update, repair, modify settings or repositories, run infrastructure diagnostics, or initiate an unsolicited plan or audit. Native installation, live access and activation are not inferred from source retrieval. See the [project system](project-system.md#on-demand-project-onboarding) for the governing behavior and boundaries.
 
+## Maintenance and Recovery
+
+PSF-specific workflow and ChatGPT bootstrap files were removed under the owner's native-only migration request. Domain instructions, native entry points and newer improvements remain. This is an intentional native alternative, not restoration of the original empty repository or verified removal of private ChatGPT settings. Prior files, installation metadata and original restoration evidence remain reachable in Git history. Before any rollback, compare the prior and current revisions, preserve intervening work, and obtain authorization for the exact corrective change; never reset the whole repository or force-push.
+
 ## Validation Status
 
-Project sources and PSF candidate integration are prepared for native activation and independent behavioral verification. Repository publication, restoration evidence, actual native settings, fresh-session behavior and Voice Mode are separate milestones. No live infrastructure access, native activation, stable-release certification or Voice Mode behavior is claimed by this README. Verify affected behavior and report outstanding checks rather than assuming success.
+PSF repository integration is retired in favor of the existing native source contract. Repository source verification, actual client instruction discovery, connector readiness, fresh-session behavior and Voice Mode are separate milestones. No live infrastructure access, external ChatGPT settings change, cross-provider activation or Voice Mode behavior is claimed by this README. Verify affected behavior and report outstanding checks rather than assuming success.
 
 <!--
 AI ONBOARDING
-Identify this exact repository, branch, applicable revision and system. For native clients follow AGENTS.md and the system's native source operations contract; for ChatGPT retrieve governing instructions through authorized GitHub access and its installed workflow. Consult the installed workflow for installation, recovery and verification; use project-owned governing sources for each applicable request. Report actual source revisions, status and limitations. This README is navigation, not authority or authorization.
+Identify this exact repository, branch, applicable revision and system. Follow AGENTS.md and the system's native source operations contract for initialization, maintenance, recovery and verification; use project-owned governing sources for each applicable request. Report actual source revisions, status and limitations. This README is navigation, not authority or authorization.
 
 AI MAINTENANCE
-Follow the project system; use the installed workflow for ChatGPT source operations and the native source operations contract for native clients. Retrieve applicable current eligibility policy and pinned template content before template work. Preserve unique content, privacy, recovery evidence and unrelated instructions. Use applicable Optimon planning and CRIF impact review, guarded publication and verified read-back. Separate native settings and behavior from repository persistence. Report limitations; do not initiate unrelated workflows or automatically update downstream projects.
+Follow the project system and its native source operations contract. Retrieve applicable current eligibility policy and pinned template content before template work. Preserve unique content, privacy, recovery evidence and unrelated instructions. Use applicable Optimon planning and CRIF impact review, guarded publication and verified read-back. Separate native settings and behavior from repository persistence. Report limitations; do not initiate unrelated workflows or automatically update downstream projects.
 -->
